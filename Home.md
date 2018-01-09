@@ -6,7 +6,7 @@ Mapzen Search also enables the opposite workflow, known as [reverse geocoding](r
 
 ## Features of Mapzen Search
 
-- [Forward geocoding](search.md) to find a place by searching for an address or name
+- [Forward geocoding](search) to find a place by searching for an address or name
 - [Reverse geocoding](reverse.md) to find what is located at a certain coordinate location
 - [Autocomplete](autocomplete.md) to give real-time result suggestions without having to type the whole location
 - [Global coverage with prioritized local results](search.md#prioritize-results-by-proximity)
