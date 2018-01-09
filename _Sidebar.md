@@ -1,6 +1,7 @@
 ## Pelias API
 
 [Home](https://github.com/ch33hau/packt_free_learning/wiki/Home)
+
 [Glossary](https://github.com/ch33hau/packt_free_learning/wiki/glossary)
 [Search](https://github.com/ch33hau/packt_free_learning/wiki/search)
 [Reverse geocoding](https://github.com/ch33hau/packt_free_learning/wiki/reverse)
