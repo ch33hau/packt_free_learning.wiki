@@ -5,7 +5,7 @@
 * [Search](https://github.com/ch33hau/packt_free_learning/wiki/search)
 * [Reverse geocoding](https://github.com/ch33hau/packt_free_learning/wiki/reverse)
 * [Autocomplete](https://github.com/ch33hau/packt_free_learning/wiki/autocomplete)
-* [Place](https://github.com/ch33hau/packt_free_learning/wiki/place)
+* [Place](/wiki/place)
 * [Structured geocoding](https://github.com/ch33hau/packt_free_learning/wiki/structured-geocoding)
 * [Addresses](https://github.com/ch33hau/packt_free_learning/wiki/addresses)
 * [API Responses](https://github.com/ch33hau/packt_free_learning/wiki/response)
