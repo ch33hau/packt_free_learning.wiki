@@ -21,7 +21,7 @@ Mapzen Search works over HTTPS and HTTP. You are strongly encouraged to use HTTP
 
 ## Search the world
 
-![Searching globally](/images/world_all.png)
+![Searching globally](images/world_all.png)
 
 In the simplest search, you can provide only one parameter, the text you want to match in any part of the location details. To do this, build a query where the `text` parameter is set to the item you want to find.
 
